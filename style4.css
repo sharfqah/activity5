@@ -1,0 +1,29 @@
+#social-media {
+    background: #2f3550;
+}
+
+.m-heading {
+    font-weight: 700;
+    margin-top: 6px;
+}
+
+.media_link {
+    border: 2px solid #f2a900;
+    border-radius: 4px;
+    padding: 14px 18px;
+    margin-right: 16px;
+    background: transparent;
+    text-align: left;
+}
+
+.row.pt-5 {
+    gap: 18px;
+}
+
+.media-link i {
+    font-size: 22px;
+}
+
+.media_link.bg-warning {
+    border: 2px solid #f2a900;
+}
